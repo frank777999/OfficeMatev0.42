@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OfficeMate · 个人办公助手 Agent</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --ink: #1c2430; --sub: #6b7686;
+    --blue: #2563eb; --blue-bg: #eff4ff; --green: #16a34a; --green-bg: #ecfdf3;
+    --amber: #d97706; --amber-bg: #fff7e8; --red: #dc2626; --red-bg: #fef2f2;
+    --border: #e3e7ee; --radius: 12px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--ink); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 20px 60px; }
+  header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 4px; }
+  header h1 { font-size: 22px; }
+  header h1 em { color: var(--blue); font-style: normal; }
+  header .tag { font-size: 12px; color: var(--sub); background: var(--blue-bg); border: 1px solid #d7e3ff; padding: 2px 10px; border-radius: 999px; }
+  .slogan { color: var(--sub); font-size: 13px; margin: 6px 0 18px; }
+  nav { display: flex; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+  nav button { border: 1px solid var(--border); background: var(--card); padding: 8px 18px; border-radius: 10px; cursor: pointer; font-size: 14px; color: var(--sub); }
+  nav button.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .page { display: none; }
+  .page.active { display: block; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 14px; }
+  .card h2 { font-size: 16px; margin-bottom: 12px; }
+  .card h2 small { color: var(--sub); font-weight: 400; margin-left: 8px; font-size: 12px; }
+  label { display: block; font-size: 12px; color: var(--sub); margin: 10px 0 4px; }
+  input[type=text], input[type=date], textarea, select {
+    width: 100%; border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 14px; font-family: inherit; background: #fff;
+  }
+  textarea { min-height: 180px; line-height: 1.6; resize: vertical; }
+  .row { display: flex; gap: 12px; }
+  .row > div { flex: 1; }
+  .btn { margin-top: 14px; background: var(--blue); color: #fff; border: 0; padding: 10px 26px; border-radius: 10px; font-size: 15px; cursor: pointer; }
+  .btn:disabled { opacity: .5; cursor: wait; }
+  .btn.ghost { background: var(--card); color: var(--ink); border: 1px solid var(--border); }
+  .status { margin: 18px 0 4px; font-size: 13px; color: var(--sub); }
+  .pill { display: inline-block; font-size: 12px; padding: 2px 10px; border-radius: 999px; }
+  /* v0.5 语气人格切换 */
+  .persona-switch { display: flex; gap: 10px; margin-top: 6px; }
+  .persona-btn { flex: 1; text-align: left; padding: 10px 14px; border: 2px solid var(--line, #d8dee9); border-radius: 12px; background: #fff; cursor: pointer; font-size: 14px; font-weight: 600; color: #333; transition: all .15s; }
+  .persona-btn small { display: block; font-weight: 400; color: #888; margin-top: 2px; }
+  .persona-btn.active { border-color: var(--blue); background: #eef4ff; color: var(--blue); }
+  .persona-btn.active small { color: var(--blue); }
+  .pill.open { background: var(--blue-bg); color: var(--blue); }
+  .pill.done { background: var(--green-bg); color: var(--green); }
+  .pill.blocked { background: var(--red-bg); color: var(--red); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; color: var(--sub); font-weight: 500; padding: 8px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  td { padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  td.q { color: var(--sub); font-size: 12px; }
+  .stats { display: flex; gap: 10px; margin: 12px 0; flex-wrap: wrap; }
+  .stat { flex: 1; min-width: 120px; background: var(--bg); border-radius: 10px; padding: 12px 14px; }
+  .stat b { font-size: 20px; display: block; }
+  .stat span { font-size: 12px; color: var(--sub); }
+  .hint { font-size: 12px; color: var(--sub); line-height: 1.7; }
+  .change { border-left: 3px solid var(--amber); background: var(--amber-bg); padding: 8px 12px; border-radius: 0 8px 8px 0; margin: 8px 0; font-size: 13px; }
+  pre.md { white-space: pre-wrap; font-family: inherit; font-size: 14px; line-height: 1.8; }
+  pre.code { background: #0f1729; color: #d6e2f0; padding: 14px; border-radius: 8px; overflow: auto; font-size: 12px; max-height: 300px; }
+  details { margin-bottom: 10px; }
+  details summary { cursor: pointer; font-size: 13px; color: var(--sub); padding: 6px 0; }
+  .empty { color: var(--sub); font-size: 13px; padding: 18px 0; text-align: center; }
+  .ok-badge { color: var(--green); font-weight: 600; }
+  .fail-badge { color: var(--red); font-weight: 600; }
+  .top-note { background: var(--blue-bg); border: 1px solid #d7e3ff; border-radius: 10px; padding: 10px 14px; font-size: 12px; color: var(--sub); margin-bottom: 14px; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Office<em>Mate</em></h1>
+    <span class="tag">demo · 会议纪要→行动项闭环 + 周报复盘</span>
+  </header>
+  <div class="slogan">带着记忆库的办公搭子：吃进会议记录，吐出行动项闭环，周报自动复盘——用得越久越懂你的团队。</div>
+
+  <nav>
+    <button data-page="meeting" class="active">📝 录入会议</button>
+    <button data-page="report">📊 周报复盘</button>
+    <button data-page="board">✅ 行动项看板</button>
+    <button data-page="memory">🧠 记忆库 · 日志（透明页）</button>
+    <button data-page="load" class="ghost">📦 载入样例（先点这个）</button>
+  </nav>
+
+  <div class="top-note" id="loadNote" style="display:none"></div>
+
+  <!-- ============ 录入会议 ============ -->
+  <section class="page active" id="page-meeting">
+    <div class="card">
+      <h2>录入会议记录 <small>粘贴原始记录即可，格式不限</small></h2>
+      <div class="row">
+        <div><label>会议标题</label><input type="text" id="mTitle" placeholder="例：产品周会"></div>
+        <div><label>日期</label><input type="date" id="mDate"></div>
+      </div>
+      <label>会议记录原文</label>
+      <textarea id="mText" placeholder="把整段会议记录粘进来——对话体、流水账都行，agent 自己找行动项"></textarea>
+      <button class="btn" id="btnMeeting">提交 → 提取行动项 + 跟踪旧项</button>
+      <div class="status" id="mStatus"></div>
+    </div>
+    <div id="mResult"></div>
+  </section>
+
+  <!-- ============ 周报复盘 ============ -->
+  <section class="page" id="page-report">
+    <div class="card">
+      <h2>生成周报复盘 <small>自动拉取本周行动项记忆，含状态流转证据</small></h2>
+      <div class="row">
+        <div><label>以哪天为基准（默认今天）</label><input type="date" id="rDate"></div>
+        <div>
+          <label>语气人格（v0.5 个性功能——事实与数字不变，只换说法）</label>
+          <div class="persona-switch">
+            <button class="persona-btn active" data-p="formal" onclick="setPersona('formal')">📄 正式汇报<small>给领导看：结论先行</small></button>
+            <button class="persona-btn" data-p="buddy" onclick="setPersona('buddy')">🧩 战友搭子<small>给伙伴看：说人话战报</small></button>
+          </div>
+        </div>
+      </div>
+      <button class="btn" id="btnReport">生成本周复盘</button>
+      <div class="status" id="rStatus"></div>
+    </div>
+    <div id="rResult"></div>
+  </section>
+
+  <!-- ============ 看板 ============ -->
+  <section class="page" id="page-board">
+    <div class="card">
+      <h2>行动项看板 <small>记忆库全量，状态流转可追溯</small></h2>
+      <div class="stats" id="bStats"></div>
+      <div id="bTable"></div>
+      <button class="btn ghost" id="btnRefreshBoard">刷新</button>
+    </div>
+  </section>
+
+  <!-- ============ 记忆库·日志 ============ -->
+  <section class="page" id="page-memory">
+    <div class="card">
+      <h2>记忆库（透明页） <small>agent 记了什么，用户全都能看——可审计是设计要求，不是彩蛋</small></h2>
+      <details open><summary>行动项表 action_items.json</summary><pre class="code" id="dumpItems">（空）</pre></details>
+      <details><summary>会议存档 meetings.json</summary><pre class="code" id="dumpMeetings">（空）</pre></details>
+      <details><summary>周报存档 weekly_reports.json</summary><pre class="code" id="dumpReports">（空）</pre></details>
+    </div>
+    <div class="card">
+      <h2>运行日志（可观测性） <small>每次运行的 token / 延迟 / 工具轨迹——评测集的数据源</small></h2>
+      <div id="logRuns"></div>
+    </div>
+    <div class="card">
+      <h2>工具箱</h2>
+      <button class="btn ghost" id="btnReset" title="清空记忆库与日志">重置演示数据（危险）</button>
+    </div>
+  </section>
+
+  <!-- ============ 样例载入 ============ -->
+  <section class="page" id="page-load">
+    <div class="card">
+      <h2>载入样例会议 <small>两场虚构会议（同一批人），演示"跨会议跟踪"的完整闭环</small></h2>
+      <p class="hint" style="margin-bottom:10px">样例一：周一项目周会（含 4 个行动项）→ 样例二：一周后的跟进会（部分旧项完成/受阻，另有新任务）。载入后依次提交两场会议，再看行动项看板和周报复盘。</p>
+      <button class="btn" id="btnLoad1">① 载入样例会议 1（周会）到输入框</button>
+      <button class="btn ghost" id="btnLoad2" style="margin-top:8px">② 载入样例会议 2（一周后跟进会）到输入框</button>
+    </div>
+  </section>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const fmt = n => (n ?? 0).toLocaleString();
+
+/* ---------- tab 切换 ---------- */
+document.querySelectorAll('nav button[data-page]').forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll('nav button[data-page]').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    $('#page-' + b.dataset.page).classList.add('active');
+    if (b.dataset.page === 'board') refreshBoard();
+    if (b.dataset.page === 'memory') refreshMemory();
+  };
+});
+
+/* ---------- 录入会议 ---------- */
+$('#btnMeeting').onclick = async () => {
+  const body = {
+    title: $('#mTitle').value.trim(),
+    date: $('#mDate').value || undefined,
+    meeting_text: $('#mText').value,
+  };
+  if (!body.meeting_text.trim()) { $('#mStatus').textContent = '会议记录为空'; return; }
+  $('#btnMeeting').disabled = true;
+  $('#mStatus').textContent = '⏳ agent 执行中：提取行动项 + 对照旧行动项跟踪（两次模型调用 + 记忆库读写）…';
+  try {
+    const r = await (await fetch('/api/meeting', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })).json();
+    if (!r.ok) throw new Error(r.error);
+    renderMeeting(r.result);
+    $('#mStatus').innerHTML = `<span class="ok-badge">✅ 完成</span> · ${r.result._run.llm_calls} 次模型调用 · ${fmt(r.result._run.llm_total_tokens)} tokens · ${r.result._run.latency_ms} ms`;
+  } catch (e) {
+    $('#mStatus').innerHTML = `<span class="fail-badge">❌ 失败</span> ${e.message}`;
+  } finally { $('#btnMeeting').disabled = false; }
+};
+
+function renderMeeting(r) {
+  let h = `<div class="card"><h2>本次提取（${r.meeting.id} · ${fmt(r.stats.new_items)} 个新行动项）</h2>`;
+  if (!r.extracted_items.length) h += `<div class="empty">本次会议没有提取到行动项</div>`;
+  else h += `<table><tr><th>行动项</th><th>负责人</th><th>截止</th><th>原文锚点</th></tr>` +
+    r.extracted_items.map(i => `<tr><td>${esc(i.content)}</td><td>${esc(i.owner)}</td><td>${esc(i.deadline || '—')}</td><td class="q">"${esc(i.quote)}"</td></tr>`).join('') + `</table>`;
+  h += `</div>`;
+  if (r.status_changes.length) {
+    h += `<div class="card"><h2>旧行动项状态流转（跨会议跟踪命中 ${r.status_changes.length} 项）</h2>` +
+      r.status_changes.map(c => `<div class="change"><b>${esc(c.item_id)}</b> ${esc(c.content)}：${esc(c.from)} → <span class="pill ${c.to}">${c.to}</span><br><span class="q">证据："${esc(c.evidence)}"</span></div>`).join('') + `</div>`;
+  } else if (r.stats.old_items_checked > 0) {
+    h += `<div class="card"><h2>旧行动项状态流转</h2><div class="empty">本次会议未提到任何 open 状态的旧行动项（已检查 ${r.stats.old_items_checked} 项）</div></div>`;
+  }
+  h += `<div class="card"><h2>剩余 open 行动项（记忆库当前状态）</h2><table><tr><th>ID</th><th>行动项</th><th>负责人</th><th>截止</th><th>状态</th></tr>` +
+    (r.open_items_remaining.length
+      ? r.open_items_remaining.map(i => `<tr><td>${i.id}</td><td>${esc(i.content)}</td><td>${esc(i.owner)}</td><td>${esc(i.deadline || '—')}</td><td><span class="pill open">open</span></td></tr>`).join('')
+      : `<tr><td colspan="5" class="empty">全部闭环 🎉</td></tr>`) + `</table></div>`;
+  $('#mResult').innerHTML = h;
+}
+
+/* ---------- 周报 ---------- */
+let reportPersona = 'formal';   // v0.5 个性功能：formal=正式汇报 / buddy=战友搭子
+function setPersona(p) {
+  reportPersona = p;
+  document.querySelectorAll('.persona-btn').forEach(b => b.classList.toggle('active', b.dataset.p === p));
+  $('#rStatus').textContent = `语气已切换：${p === 'buddy' ? '战友搭子（说人话战报）' : '正式汇报（给领导看）'}——点"生成周报"生效`;
+}
+$('#btnReport').onclick = async () => {
+  const body = { date: $('#rDate').value || undefined, persona: reportPersona };
+  $('#btnReport').disabled = true;
+  $('#rStatus').textContent = '⏳ 拉取本周行动项记忆 → 生成复盘…';
+  try {
+    const r = await (await fetch('/api/report', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })).json();
+    if (!r.ok) throw new Error(r.error);
+    const s = r.result.stats;
+    const pName = r.result.persona === 'buddy' ? '战友搭子' : '正式汇报';
+    $('#rResult').innerHTML = `<div class="card"><h2>周报复盘（${r.result.week}）· ${pName}语气</h2>
+      <div class="stats">
+        <div class="stat"><b>${s.created}</b><span>本周新增</span></div>
+        <div class="stat"><b>${s.done}</b><span>本周完成</span></div>
+        <div class="stat"><b>${s.blocked}</b><span>受阻</span></div>
+        <div class="stat"><b>${s.open}</b><span>未完成</span></div>
+        <div class="stat"><b>${s.completion_rate ?? '—'}</b><span>完成率</span></div>
+      </div>
+      <pre class="md">${esc(r.result.content)}</pre>
+      <div class="q" style="margin-top:8px">数字校验：${r.result.number_check && r.result.number_check.length ? '❌ ' + JSON.stringify(r.result.number_check) : '✓ 全部一致（语气切换不影响数字纪律）'}</div></div>`;
+    $('#rStatus').innerHTML = `<span class="ok-badge">✅ 完成</span> · ${r.result._run.llm_calls} 次模型调用 · ${fmt(r.result._run.llm_total_tokens)} tokens · ${r.result._run.latency_ms} ms`;
+  } catch (e) {
+    $('#rStatus').innerHTML = `<span class="fail-badge">❌ 失败</span> ${e.message}`;
+  } finally { $('#btnReport').disabled = false; }
+};
+
+/* ---------- 看板 ---------- */
+async function refreshBoard() {
+  const r = await (await fetch('/api/items')).json();
+  const items = r.items || [];
+  const stat = k => items.filter(i => i.status === k).length;
+  $('#bStats').innerHTML = `
+    <div class="stat"><b>${items.length}</b><span>累计行动项</span></div>
+    <div class="stat"><b>${stat('open')}</b><span>open</span></div>
+    <div class="stat"><b>${stat('done')}</b><span>done</span></div>
+    <div class="stat"><b>${stat('blocked')}</b><span>blocked</span></div>`;
+  $('#bTable').innerHTML = items.length ? `<table>
+    <tr><th>ID</th><th>行动项</th><th>负责人</th><th>截止</th><th>状态</th><th>状态轨迹</th><th>来源</th></tr>
+    ${items.map(i => `<tr><td>${i.id}</td><td>${esc(i.content)}</td><td>${esc(i.owner)}</td><td>${esc(i.deadline || '—')}</td>
+      <td><span class="pill ${i.status}">${i.status}</span></td>
+      <td class="q">${(i.status_history || []).map(h => `${h.from || '∅'}→${h.to}`).join(' | ')}</td>
+      <td class="q">${i.source_meeting_id || '—'}</td></tr>`).join('')}</table>`
+    : `<div class="empty">记忆库为空——先去「录入会议」或「载入样例」</div>`;
+}
+$('#btnRefreshBoard').onclick = refreshBoard;
+
+/* ---------- 记忆库·日志 ---------- */
+async function refreshMemory() {
+  const m = await (await fetch('/api/memory')).json();
+  $('#dumpItems').textContent = JSON.stringify(m.action_items, null, 2) || '[]';
+  $('#dumpMeetings').textContent = JSON.stringify(m.meetings, null, 2) || '[]';
+  $('#dumpReports').textContent = JSON.stringify(m.weekly_reports, null, 2) || '[]';
+  const l = await (await fetch('/api/logs')).json();
+  $('#logRuns').innerHTML = (l.runs || []).length ? `<table>
+    <tr><th>时间</th><th>任务</th><th>结果</th><th>延迟</th><th>LLM 调用</th><th>tokens</th><th>工具轨迹</th></tr>
+    ${l.runs.map(r => `<tr><td class="q">${r.ts.slice(11, 19)}</td><td>${r.task}</td>
+      <td>${r.outcome === 'success' ? '<span class="ok-badge">✓</span>' : `<span class="fail-badge">✗ ${esc(r.error || '')}</span>`}</td>
+      <td>${fmt(r.latency_ms)} ms</td><td>${r.llm_calls}</td><td>${fmt(r.llm_total_tokens)}</td>
+      <td class="q">${(r.tools_trace || []).map(t => t.tool).join(' → ')}</td></tr>`).join('')}</table>`
+    : `<div class="empty">还没有运行记录</div>`;
+}
+
+/* ---------- 重置 ---------- */
+$('#btnReset').onclick = async () => {
+  if (!confirm('清空记忆库与全部日志？')) return;
+  await fetch('/api/reset', { method: 'POST' });
+  refreshMemory(); refreshBoard();
+};
+
+/* ---------- 样例载入 ---------- */
+const SAMPLES = {
+  s1: { title: 'AI 助手项目周会（周一）', text: `参会人：林经理、小周、阿凯、我（产品）
+林经理：先同步下进度。原型这块怎么样了？
+小周：主流程已经搭完了，录入会议、提取行动项这两条都能跑。就是工具调用的稳定性还差一点，这周三之前我把重试逻辑加上。
+林经理：好。评测那边呢？
+我：评测用例清单我明天整理出初版，周五前给大家过一遍。
+阿凯：数据侧我这边没有阻塞，等着接你们的输出。对了，上次说的安全评审，我得先拿到合规侧的检查清单才能启动，那个清单我周四前去找王法务要。
+林经理：行。那下周这个时间我们对一下安全评审的安排。另外阿凯，部署环境的事你别忘了跟运维打招呼，尽早锁定资源。
+阿凯：行，我今天下班前就在群里跟运维说。
+林经理：还有件事，竞品那边我看了下别家也有类似功能，具体分析我抽空自己看，先不占用大家时间。散会。` },
+  s2: { title: 'AI 助手项目跟进会（一周后）', text: `参会人：林经理、小周、阿凯、我（产品）
+林经理：上周布置的事各自说说。
+小周：重试逻辑搞完了，周三上线的，这两天的错误率明显下来了，工具调用失败基本都能自动恢复。
+林经理：不错。评测用例呢？
+我：初版清单整理出来了，但还没跟大家对，我周五说的那个评审会没排上，会议室约不到，得挪到下周。内容本身没风险，就是时间往后拖了。
+林经理：行，下周一我来约，你把清单先发群里。
+阿凯：合规检查清单拿到了，王法务周四给我的，安全评审我准备下周三正式启动。不过部署环境那边还没弄，运维最近在搞大促保障，说资源要等大促结束才批，我催了两回了。
+林经理：部署这个算卡住了，大促结束时间你今天去问清楚，给我个明确时间点，我这边好去协调。另外本周内大家把手头数据备份做一下，防个万一。
+小周：备份我来统一做，周五完成。` },
+};
+$('#btnLoad1').onclick = () => { fillSample(SAMPLES.s1); };
+$('#btnLoad2').onclick = () => { fillSample(SAMPLES.s2); };
+function fillSample(s) {
+  $('#mTitle').value = s.title;
+  $('#mText').value = s.text;
+  document.querySelector('nav button[data-page=meeting]').click();
+  $('#mStatus').textContent = '已载入样例，点击提交开始执行';
+}
+
+function esc(s) { return String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+/* 刷新看板预填日期 */
+$('#mDate').value = new Date().toISOString().slice(0, 10);
+$('#rDate').value = new Date().toISOString().slice(0, 10);
+</script>
+</body>
+</html>

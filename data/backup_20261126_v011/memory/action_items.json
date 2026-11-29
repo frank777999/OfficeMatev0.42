@@ -1,0 +1,130 @@
+{
+  "items": [
+    {
+      "id": "ai_001",
+      "content": "准备数据迁移脚本",
+      "owner": "刘强",
+      "deadline": "2026-11-15",
+      "quote": "刘强：数据迁移脚本这周就得准备，2026-11-15 前完成初版，给测试环境用。",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-26T10:19:15.451Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 11,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:15.451Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_002",
+      "content": "补交安全评估报告",
+      "owner": "陈静",
+      "deadline": "尽快",
+      "quote": "陈静：还有一件事，安全评估报告，之前排的是 2026-11-05 前交，这个时间已经过了，我重新要一下，尽快补上。",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-26T10:19:15.451Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:15.451Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_003",
+      "content": "完成灰度方案文档",
+      "owner": "未指明",
+      "deadline": "2026-12-15",
+      "quote": "刘强：灰度方案文档不着急，2026-12-15 前给我评审就行。",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-26T10:19:15.451Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:15.451Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_004",
+      "content": "补录上季度漏项",
+      "owner": "陈静",
+      "deadline": null,
+      "quote": "陈静：上季度漏了两项，补录一下。",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-26T10:19:36.106Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:36.106Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_005",
+      "content": "提交用例评审报告",
+      "owner": "陈静",
+      "deadline": "2026-11-05",
+      "quote": "用例评审报告，2026-11-05 前交给测试组归档。",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-26T10:19:36.106Z",
+      "status": "open",
+      "flags": [
+        "inverted"
+      ],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:36.106Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_006",
+      "content": "归档压测结果文档",
+      "owner": "陈静",
+      "deadline": "2026-11-08",
+      "quote": "压测结果文档，2026-11-08 前归档。",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-26T10:19:36.107Z",
+      "status": "open",
+      "flags": [
+        "inverted"
+      ],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-26T10:19:36.107Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    }
+  ]
+}

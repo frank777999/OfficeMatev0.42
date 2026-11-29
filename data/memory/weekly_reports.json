@@ -1,0 +1,1747 @@
+{
+  "reports": [
+    {
+      "id": "rpt_001",
+      "created_at": "2026-11-28T02:13:26.314Z",
+      "week": "2026-11-23~2026-11-29",
+      "content": "# 办公助手周报（2026-11-23 ~ 2026-11-29）\n\n## 系统统计\n- 本周新增 13 项\n- 本周完成 1 项\n- 完成率 7.7%\n- 逾期共 25 项\n\n## 亮点\n本周仅完成1项：合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）。该任务已于11/14定稿并上线，但\"默认勾选协议\"收到3起投诉，12月将改为显式确认。\n\n## 风险项\n\n### 高风险逾期项（逾期超过14天）\n1. 修改连接池上限 200 → 500，清理慢查询日志（逾期18天）\n2. 活动页改静态 H5，释放前端 2 人天（逾期15天）\n3. 输出下单漏斗 5 个埋点字段清单（逾期17天）\n4. 补埋 12 个埋点并自测（逾期16天）\n5. 埋点验收，确认 5 个关键事件可在看板查到（逾期15天）\n6. 输出压测方案（含 mock 范围、沙箱范围、限流假设）（逾期16天）\n7. PRD 删除免密段落，补充'到手价含运费'字段定义（逾期19天）\n8. 协调个人中心借调 1 人天（逾期18天）\n9. 更新技术方案 v1.0：补 traceId、降级路径、幂等验收项（逾期15天）\n10. 确认 requestId 在超时重试、网络错误重试下的复用实现（逾期15天，阻塞状态）\n11. 提供 batchDeduct 接口文档与联调环境（逾期14天）\n12. 提供运费试算接口文档与联调环境（逾期14天）\n13. 输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）（逾期15天）\n14. 完成 AB 实验方案（10% 对照组、观察指标、最小样本量）（逾期12天）\n15. 提供沙箱支付账号 20 个 + 限流规则说明（逾期15天）\n16. 编写降级路径测试用例（21 条）（逾期11天）\n17. 更新 PRD v1.4：删免密、含运费口径、协议提示位置（逾期15天）\n18. 窗口期值班表（11/20 - 11/23）（逾期10天）\n\n### 中风险逾期项（逾期7-14天）\n1. 11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线（逾期10天，已取消）\n2. 配置 **-oneclick 开关与自动停量规则（逾期11天）\n3. 压测报告\"假设与限制\"一节复核签字（逾期8天）\n\n### 低风险逾期项（逾期7天内）\n1. 灰度期值班升级（逾期2天）\n2. 发布计划调整（逾期2天）\n3. 本次故障整理为案例（逾期1天）\n\n### 阻塞项\n确认 requestId 在超时重试、网络错误重试下的复用实现（逾期15天）。该任务在11/12评审会已明确\"超时重试必须复用 requestId\"，并作为验收项，但交付时结论为\"仅网络错误分支复用，超时分支待确认\"，且该结论未回流到评审会，也未进入风险登记。建议：立即召开技术评审会，明确超时重试的 requestId 复用方案。\n\n## 待人工复核\n以下行动项因证据校验未通过，自动跟踪已暂停：\n1. 输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n2. 补埋 12 个埋点并自测 - 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n3. 埋点验收，确认 5 个关键事件可在看板查到 - 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n4. 输出压测方案（含 mock 范围、沙箱范围、限流假设）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n5. 配置 **-oneclick 开关与自动停量规则 - 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n6. PRD 删除免密段落，补充'到手价含运费'字段定义 - 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n\n## 下周关注\n1. 大量逾期项长期未解决，建议优先处理高风险逾期项，特别是与系统性能和稳定性相关的任务\n2. 多个埋点相关任务逾期严重，可能影响数据采集和分析能力\n3. 阻塞项\"确认 requestId 在超时重试、网络错误重试下的复用实现\"需要尽快解决，避免影响后续系统稳定性\n4. 本周新增任务13项，仅完成1项，需关注下周执行效率",
+      "stats": {
+        "created": 13,
+        "done": 1,
+        "blocked": 1,
+        "open": 13,
+        "overdue_all": 25,
+        "completion_rate": 0.08
+      },
+      "number_check": {
+        "violations": [],
+        "checked_at": "2026-11-28T02:13:26.314Z"
+      },
+      "raw_data": {
+        "系统统计": {
+          "week_start": "2026-11-23",
+          "week_end": "2026-11-29",
+          "created_this_week_count": 13,
+          "completed_this_week_count": 1,
+          "blocked_this_week_count": 1,
+          "still_open_count": 13,
+          "overdue_total": 25,
+          "completion_rate_percent": 7.7
+        },
+        "week": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "created_this_week": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01"
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05"
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00"
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10"
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27"
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01"
+          }
+        ],
+        "completed_this_week": [
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "evidence": "合规文案 A-15 已于 11/14 定稿并上线，但\"默认勾选协议\"收到 3 起投诉，12 月改为显式确认（关联 11/12 评审会 **（合规）保留意见）。"
+          }
+        ],
+        "blocked": [
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "evidence": "11/12 评审会 D-09 已明确\"超时重试必须复用 requestId\"，并作为 A-12 的验收项。A-12 在 11/13 交付时，结论是\"仅网络错误分支复用，超时分支待确认\"；该结论没有回流到评审会，也没有进风险登记（R-06 写了触发条件，但无人跟踪）。"
+          }
+        ],
+        "still_open": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 1
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          }
+        ],
+        "overdue_all": [
+          {
+            "content": "修改连接池上限 200 → 500，清理慢查询日志",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-10 23:30",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "活动页改静态 H5，释放前端 2 人天",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "days_overdue": 17,
+            "status": "open"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-18 22:00",
+            "days_overdue": 10,
+            "status": "cancelled"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "days_overdue": 19,
+            "status": "open"
+          },
+          {
+            "content": "协调个人中心借调 1 人天",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-10 12:00",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "更新技术方案 v1.0：补 traceId、降级路径、幂等验收项",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "blocked"
+          },
+          {
+            "content": "提供 batchDeduct 接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "提供运费试算接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "done"
+          },
+          {
+            "content": "输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "完成 AB 实验方案（10% 对照组、观察指标、最小样本量）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-16",
+            "days_overdue": 12,
+            "status": "open"
+          },
+          {
+            "content": "提供沙箱支付账号 20 个 + 限流规则说明",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "编写降级路径测试用例（21 条）",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-17",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "更新 PRD v1.4：删免密、含运费口径、协议提示位置",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "窗口期值班表（11/20 - 11/23）",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-18",
+            "days_overdue": 10,
+            "status": "open"
+          },
+          {
+            "content": "压测报告\"假设与限制\"一节复核签字",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-20",
+            "days_overdue": 8,
+            "status": "open"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "days_overdue": 1,
+            "status": "open"
+          }
+        ],
+        "pending_review": [
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "补埋 12 个埋点并自测"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "埋点验收，确认 5 个关键事件可在看板查到"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出压测方案（含 mock 范围、沙箱范围、限流假设）"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "配置 **-oneclick 开关与自动停量规则"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "PRD 删除免密段落，补充'到手价含运费'字段定义"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rpt_002",
+      "created_at": "2026-11-28T03:34:04.301Z",
+      "week": "2026-11-23~2026-11-29",
+      "content": "# 办公助手周报（2026-11-23 ~ 2026-11-29）\n\n## 数字事实\n- 本周新增 13 项\n- 本周完成 1 项\n- 未完成 13 项\n- 完成率 7.7%\n- 逾期共 25 项\n\n## 亮点\n本周完成合规文案定稿工作，包含协议提示、地址使用目的说明及隐私政策更新。已按计划上线，但针对\"默认勾选协议\"问题已收到3起投诉，计划12月改为显式确认。\n\n## 风险项\n1. **修改连接池上限 200 → 500，清理慢查询日志**（逾期18天，SRE负责）\n2. **活动页改静态 H5，释放前端 2 人天**（逾期15天，前端负责人负责）\n3. **输出下单漏斗 5 个埋点字段清单**（逾期17天，数据分析负责）\n4. **补埋 12 个埋点并自测**（逾期16天，前端负责人负责）\n5. **埋点验收，确认 5 个关键事件可在看板查到**（逾期15天，测试负责人负责）\n6. **输出压测方案**（逾期16天，后端A负责）\n7. **配置开关与自动停量规则**（逾期11天，SRE负责）\n8. **PRD 删除免密段落，补充'到手价含运费'字段定义**（逾期19天，产品经理负责）\n9. **协调个人中心借调 1 人天**（逾期18天，产品负责人负责）\n10. **更新技术方案 v1.0**（逾期15天，后端A负责）\n11. **确认 requestId 在超时重试、网络错误重试下的复用实现**（逾期15天，前端负责人负责，状态：阻塞）\n12. **提供 batchDeduct 接口文档与联调环境**（逾期14天，后端B负责）\n13. **提供运费试算接口文档与联调环境**（逾期14天，后端B负责）\n14. **输出埋点数据字典**（逾期15天，数据分析负责）\n15. **完成 AB 实验方案**（逾期12天，数据分析负责）\n16. **提供沙箱支付账号 20 个 + 限流规则说明**（逾期15天，后端A负责）\n17. **编写降级路径测试用例**（逾期11天，测试负责人负责）\n18. **更新 PRD v1.4**（逾期15天，产品经理负责）\n19. **窗口期值班表**（逾期10天，项目经理负责）\n20. **压测报告复核签字**（逾期8天，SRE负责）\n21. **灰度期值班升级**（逾期2天，项目经理负责）\n22. **发布计划调整**（逾期2天，产品负责人负责）\n23. **本次故障整理为案例**（逾期1天，项目经理负责）\n24. **11/18 21:00 沙箱限流验证**（逾期10天，后端A负责，状态：已取消）\n\n重点关注 requestId 复用实现问题，该问题已阻塞并影响系统稳定性，建议立即组织评审会确认超时重试分支的实现方案，并将结论同步至风险登记系统。\n\n## 待人工复核\n1. 输出下单漏斗 5 个埋点字段清单（数据分析）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n2. 补埋 12 个埋点并自测（前端负责人）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n3. 埋点验收，确认 5 个关键事件可在看板查到（测试负责人）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n4. 输出压测方案（后端A）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n5. 配置开关与自动停量规则（SRE）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n6. PRD 删除免密段落，补充'到手价含运费'字段定义（产品经理）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n\n## 下周关注\n1. 本周新增13项任务中，有4项截止日期为11月28日，需关注完成情况\n2. 多个逾期任务已超过两周，需评估是否降级或重新排期\n3. 阻塞项\"确认 requestId 在超时重试、网络错误重试下的复用实现\"需要尽快解决，避免影响系统稳定性",
+      "stats": {
+        "created": 13,
+        "done": 1,
+        "blocked": 1,
+        "open": 13,
+        "overdue_all": 25,
+        "completion_rate": 0.08
+      },
+      "persona": "formal",
+      "number_check": {
+        "violations": [],
+        "checked_at": "2026-11-28T03:34:04.300Z"
+      },
+      "raw_data": {
+        "系统统计": {
+          "week_start": "2026-11-23",
+          "week_end": "2026-11-29",
+          "created_this_week_count": 13,
+          "completed_this_week_count": 1,
+          "blocked_this_week_count": 1,
+          "still_open_count": 13,
+          "overdue_total": 25,
+          "completion_rate_percent": 7.7
+        },
+        "week": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "created_this_week": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01"
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05"
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00"
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10"
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27"
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01"
+          }
+        ],
+        "completed_this_week": [
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "evidence": "合规文案 A-15 已于 11/14 定稿并上线，但\"默认勾选协议\"收到 3 起投诉，12 月改为显式确认（关联 11/12 评审会 **（合规）保留意见）。"
+          }
+        ],
+        "blocked": [
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "evidence": "11/12 评审会 D-09 已明确\"超时重试必须复用 requestId\"，并作为 A-12 的验收项。A-12 在 11/13 交付时，结论是\"仅网络错误分支复用，超时分支待确认\"；该结论没有回流到评审会，也没有进风险登记（R-06 写了触发条件，但无人跟踪）。"
+          }
+        ],
+        "still_open": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 1
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          }
+        ],
+        "overdue_all": [
+          {
+            "content": "修改连接池上限 200 → 500，清理慢查询日志",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-10 23:30",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "活动页改静态 H5，释放前端 2 人天",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "days_overdue": 17,
+            "status": "open"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-18 22:00",
+            "days_overdue": 10,
+            "status": "cancelled"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "days_overdue": 19,
+            "status": "open"
+          },
+          {
+            "content": "协调个人中心借调 1 人天",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-10 12:00",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "更新技术方案 v1.0：补 traceId、降级路径、幂等验收项",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "blocked"
+          },
+          {
+            "content": "提供 batchDeduct 接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "提供运费试算接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "done"
+          },
+          {
+            "content": "输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "完成 AB 实验方案（10% 对照组、观察指标、最小样本量）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-16",
+            "days_overdue": 12,
+            "status": "open"
+          },
+          {
+            "content": "提供沙箱支付账号 20 个 + 限流规则说明",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "编写降级路径测试用例（21 条）",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-17",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "更新 PRD v1.4：删免密、含运费口径、协议提示位置",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "窗口期值班表（11/20 - 11/23）",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-18",
+            "days_overdue": 10,
+            "status": "open"
+          },
+          {
+            "content": "压测报告\"假设与限制\"一节复核签字",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-20",
+            "days_overdue": 8,
+            "status": "open"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "days_overdue": 1,
+            "status": "open"
+          }
+        ],
+        "pending_review": [
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "补埋 12 个埋点并自测"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "埋点验收，确认 5 个关键事件可在看板查到"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出压测方案（含 mock 范围、沙箱范围、限流假设）"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "配置 **-oneclick 开关与自动停量规则"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "PRD 删除免密段落，补充'到手价含运费'字段定义"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rpt_003",
+      "created_at": "2026-11-28T03:34:20.724Z",
+      "week": "2026-11-23~2026-11-29",
+      "content": "# 办公助手周报（2026-11-23 ~ 2026-11-29）\n\n## 数字事实\n- 本周新增 13 项\n- 本周完成 1 项\n- 完成率 7.7%\n- 逾期共 25 项\n\n## 亮点\n搞定合规文案定稿并上线，但\"默认勾选协议\"收到3起投诉，12月改为显式确认。\n\n## 风险项\n### 严重逾期（超过14天）\n- 修改连接池上限 200 → 500，清理慢查询日志（**（SRE））逾期18天\n- 活动页改静态 H5，释放前端 2 人天（**（前端负责人））逾期15天\n- 输出下单漏斗 5 个埋点字段清单（**（数据分析））逾期17天\n- 补埋 12 个埋点并自测（**（前端负责人））逾期16天\n- 埋点验收（**（测试负责人））逾期15天\n- 输出压测方案（**（后端A））逾期16天\n- 配置 **-oneclick 开关与自动停量规则（**（SRE））逾期11天\n- PRD 删除免密段落（**（产品经理））逾期19天\n- 协调个人中心借调（**（产品负责人））逾期18天\n- 更新技术方案（**（后端A））逾期15天\n- 确认 requestId 复用实现（**（前端负责人））逾期15天，blocked\n- 提供batchDeduct接口（**（后端B））逾期14天\n- 提供运费试算接口（**（后端B））逾期14天\n- 输出埋点数据字典（**（数据分析））逾期15天\n- 完成AB实验方案（**（数据分析））逾期12天\n- 提供沙箱支付账号（**（后端A））逾期15天\n- 编写降级路径测试用例（**（测试负责人））逾期11天\n- 更新PRD（**（产品经理））逾期15天\n- 窗口期值班表（**（项目经理））逾期10天\n- 压测报告复核签字（**（SRE））逾期8天\n\n### 近期逾期（1-7天）\n- 灰度期值班升级（**（项目经理））逾期2天\n- 发布计划调整（**（产品负责人））逾期2天\n- 本次故障整理为案例（**（项目经理））逾期1天\n\n### 新增风险\n- 支付预校验增加熔断（**（后端A）+ **（SRE））截止11月28日，已逾期，无进展证据\n- 频控：同一用户3秒内相同SKU重复提交直接拦截（**（后端A））截止11月28日，已逾期，无进展证据\n- 统一对客话术（**（客服主管））截止11月28日，已逾期，无进展证据\n\n## 下周关注\n1. 逾期项总数高达25项，且多数逾期超过10天，需优先处理近期逾期项\n2. 多个埋点相关任务逾期且状态为\"restatement\"，可能存在理解偏差\n3. 支付相关任务（预校验熔断、频控）逾期，可能影响业务稳定性\n\n## 待人工复核\n- 输出下单漏斗 5 个埋点字段清单（**（数据分析））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）\n- 补埋 12 个埋点并自测（**（前端负责人））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）\n- 埋点验收，确认 5 个关键事件可在看板查到（**（测试负责人））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）\n- 输出压测方案（**（后端A））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）\n- 配置 **-oneclick 开关与自动停量规则（**（SRE））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）\n- PRD 删除免密段落（**（产品经理））：自动跟踪暂停，需人工确认状态（拦截原因：restatement）",
+      "stats": {
+        "created": 13,
+        "done": 1,
+        "blocked": 1,
+        "open": 13,
+        "overdue_all": 25,
+        "completion_rate": 0.08
+      },
+      "persona": "buddy",
+      "number_check": {
+        "violations": [],
+        "checked_at": "2026-11-28T03:34:20.723Z"
+      },
+      "raw_data": {
+        "系统统计": {
+          "week_start": "2026-11-23",
+          "week_end": "2026-11-29",
+          "created_this_week_count": 13,
+          "completed_this_week_count": 1,
+          "blocked_this_week_count": 1,
+          "still_open_count": 13,
+          "overdue_total": 25,
+          "completion_rate_percent": 7.7
+        },
+        "week": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "created_this_week": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01"
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05"
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00"
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10"
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27"
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01"
+          }
+        ],
+        "completed_this_week": [
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "evidence": "合规文案 A-15 已于 11/14 定稿并上线，但\"默认勾选协议\"收到 3 起投诉，12 月改为显式确认（关联 11/12 评审会 **（合规）保留意见）。"
+          }
+        ],
+        "blocked": [
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "evidence": "11/12 评审会 D-09 已明确\"超时重试必须复用 requestId\"，并作为 A-12 的验收项。A-12 在 11/13 交付时，结论是\"仅网络错误分支复用，超时分支待确认\"；该结论没有回流到评审会，也没有进风险登记（R-06 写了触发条件，但无人跟踪）。"
+          }
+        ],
+        "still_open": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 1
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          }
+        ],
+        "overdue_all": [
+          {
+            "content": "修改连接池上限 200 → 500，清理慢查询日志",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-10 23:30",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "活动页改静态 H5，释放前端 2 人天",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "days_overdue": 17,
+            "status": "open"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-18 22:00",
+            "days_overdue": 10,
+            "status": "cancelled"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "days_overdue": 19,
+            "status": "open"
+          },
+          {
+            "content": "协调个人中心借调 1 人天",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-10 12:00",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "更新技术方案 v1.0：补 traceId、降级路径、幂等验收项",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "blocked"
+          },
+          {
+            "content": "提供 batchDeduct 接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "提供运费试算接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "done"
+          },
+          {
+            "content": "输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "完成 AB 实验方案（10% 对照组、观察指标、最小样本量）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-16",
+            "days_overdue": 12,
+            "status": "open"
+          },
+          {
+            "content": "提供沙箱支付账号 20 个 + 限流规则说明",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "编写降级路径测试用例（21 条）",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-17",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "更新 PRD v1.4：删免密、含运费口径、协议提示位置",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "窗口期值班表（11/20 - 11/23）",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-18",
+            "days_overdue": 10,
+            "status": "open"
+          },
+          {
+            "content": "压测报告\"假设与限制\"一节复核签字",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-20",
+            "days_overdue": 8,
+            "status": "open"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "days_overdue": 1,
+            "status": "open"
+          }
+        ],
+        "pending_review": [
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "补埋 12 个埋点并自测"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "埋点验收，确认 5 个关键事件可在看板查到"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出压测方案（含 mock 范围、沙箱范围、限流假设）"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "配置 **-oneclick 开关与自动停量规则"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "PRD 删除免密段落，补充'到手价含运费'字段定义"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rpt_004",
+      "created_at": "2026-11-28T03:34:44.034Z",
+      "week": "2026-11-23~2026-11-29",
+      "content": "# 办公助手行动项周报 (2026-11-23 ~ 2026-11-29)\n\n## 【系统统计】\n- 本周新增 13 项\n- 本周完成 1 项\n- 完成率 7.7%\n- 逾期共 25 项\n\n## 亮点\n本周完成合规文案定稿工作，包括协议提示、地址使用目的说明和隐私政策更新，并已上线。针对\"默认勾选协议\"问题，已收到3起投诉，计划12月改为显式确认。\n\n## 风险项\n\n### 严重逾期（超过14天）\n1. **修改连接池上限 200 → 500，清理慢查询日志**（SRE）：逾期18天\n2. **活动页改静态 H5，释放前端 2 人天**（前端负责人）：逾期15天\n3. **输出下单漏斗 5 个埋点字段清单**（数据分析）：逾期17天\n4. **补埋 12 个埋点并自测**（前端负责人）：逾期16天\n5. **埋点验收，确认 5 个关键事件可在看板查到**（测试负责人）：逾期15天\n6. **输出压测方案**（后端A）：逾期16天\n7. **PRD 删除免密段落，补充'到手价含运费'字段定义**（产品经理）：逾期19天\n8. **协调个人中心借调 1 人天**（产品负责人）：逾期18天\n9. **更新技术方案 v1.0**（后端A）：逾期15天\n10. **确认 requestId 在超时重试、网络错误重试下的复用实现**（前端负责人）：逾期15天，状态为阻塞\n11. **提供 batchDeduct 接口文档与联调环境**（后端B）：逾期14天\n12. **提供运费试算接口文档与联调环境**（后端B）：逾期14天\n13. **输出埋点数据字典**（数据分析）：逾期15天\n14. **完成 AB 实验方案**（数据分析）：逾期12天\n15. **提供沙箱支付账号 20 个 + 限流规则说明**（后端A）：逾期15天\n16. **编写降级路径测试用例**（测试负责人）：逾期11天\n17. **更新 PRD v1.4**（产品经理）：逾期15天\n18. **窗口期值班表（11/20 - 11/23）**（项目经理）：逾期10天\n\n### 中等逾期（7-14天）\n19. **配置 **-oneclick 开关与自动停量规则**（SRE）：逾期11天\n20. **压测报告\"假设与限制\"一节复核签字**（SRE）：逾期8天\n\n### 短期逾期（1-6天）\n21. **灰度期值班升级**（项目经理）：逾期2天\n22. **发布计划调整**（产品负责人）：逾期2天\n23. **本次故障整理为案例**（项目经理）：逾期1天\n\n### 其他风险项\n24. **11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线**（后端A）：逾期10天，状态已取消\n25. **合规文案定稿**（合规）：逾期14天，状态已完成\n\n**跟进建议**：严重逾期项已形成积压，建议优先处理阻塞状态的 requestId 复用实现问题，并评估逾期超过15天的项是否需要重新排期或降级处理。\n\n## 下周关注\n1. 本周新增13项任务，仅完成1项，完成率低，下周需重点关注任务执行效率\n2. 多个埋点相关任务逾期严重，可能影响数据采集和分析能力\n3. 灰度期值班、发布计划调整等项目管理相关任务逾期，可能影响项目进度\n\n## 待人工复核\n1. 输出下单漏斗 5 个埋点字段清单（数据分析）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n2. 补埋 12 个埋点并自测（前端负责人）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n3. 埋点验收，确认 5 个关键事件可在看板查到（测试负责人）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n4. 输出压测方案（后端A）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n5. 配置 **-oneclick 开关与自动停量规则（SRE）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）\n6. PRD 删除免密段落，补充'到手价含运费'字段定义（产品经理）- 自动跟踪暂停，需人工确认状态（拦截原因：条文复述）",
+      "stats": {
+        "created": 13,
+        "done": 1,
+        "blocked": 1,
+        "open": 13,
+        "overdue_all": 25,
+        "completion_rate": 0.08
+      },
+      "persona": "formal",
+      "number_check": {
+        "violations": [],
+        "checked_at": "2026-11-28T03:34:44.034Z"
+      },
+      "raw_data": {
+        "系统统计": {
+          "week_start": "2026-11-23",
+          "week_end": "2026-11-29",
+          "created_this_week_count": 13,
+          "completed_this_week_count": 1,
+          "blocked_this_week_count": 1,
+          "still_open_count": 13,
+          "overdue_total": 25,
+          "completion_rate_percent": 7.7
+        },
+        "week": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "created_this_week": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01"
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05"
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00"
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10"
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27"
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28"
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30"
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01"
+          }
+        ],
+        "completed_this_week": [
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "evidence": "合规文案 A-15 已于 11/14 定稿并上线，但\"默认勾选协议\"收到 3 起投诉，12 月改为显式确认（关联 11/12 评审会 **（合规）保留意见）。"
+          }
+        ],
+        "blocked": [
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "evidence": "11/12 评审会 D-09 已明确\"超时重试必须复用 requestId\"，并作为 A-12 的验收项。A-12 在 11/13 交付时，结论是\"仅网络错误分支复用，超时分支待确认\"；该结论没有回流到评审会，也没有进风险登记（R-06 写了触发条件，但无人跟踪）。"
+          }
+        ],
+        "still_open": [
+          {
+            "content": "幂等键改为服务端生成",
+            "owner": "**（后端A）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "支付预校验增加熔断",
+            "owner": "**（后端A）+ **（SRE）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "压测接入支付沙箱",
+            "owner": "**（测试负责人）+ **（SRE）",
+            "deadline": "2026-12-05",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "新增账务一致性看板",
+            "owner": "**（数据分析）+ **（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "补单 / 退款自动化",
+            "owner": "**（后端B）+ **（客服主管）",
+            "deadline": "2026-12-10",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+            "owner": "**（后端B）",
+            "deadline": "2026-12-08",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 2
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 1
+          },
+          {
+            "content": "统一对客话术",
+            "owner": "**（客服主管）",
+            "deadline": "2026-11-28",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "监控补齐",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-30",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+            "owner": "**（数据分析）",
+            "deadline": "2026-12-01",
+            "flags": [],
+            "days_overdue": null
+          }
+        ],
+        "overdue_all": [
+          {
+            "content": "修改连接池上限 200 → 500，清理慢查询日志",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-10 23:30",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "活动页改静态 H5，释放前端 2 人天",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "days_overdue": 17,
+            "status": "open"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "days_overdue": 16,
+            "status": "open"
+          },
+          {
+            "content": "11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-18 22:00",
+            "days_overdue": 10,
+            "status": "cancelled"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "days_overdue": 19,
+            "status": "open"
+          },
+          {
+            "content": "协调个人中心借调 1 人天",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-10 12:00",
+            "days_overdue": 18,
+            "status": "open"
+          },
+          {
+            "content": "更新技术方案 v1.0：补 traceId、降级路径、幂等验收项",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "blocked"
+          },
+          {
+            "content": "提供 batchDeduct 接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "提供运费试算接口文档与联调环境",
+            "owner": "**（后端B）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "open"
+          },
+          {
+            "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+            "owner": "**（合规）",
+            "deadline": "2026-11-14",
+            "days_overdue": 14,
+            "status": "done"
+          },
+          {
+            "content": "输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "完成 AB 实验方案（10% 对照组、观察指标、最小样本量）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-16",
+            "days_overdue": 12,
+            "status": "open"
+          },
+          {
+            "content": "提供沙箱支付账号 20 个 + 限流规则说明",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "编写降级路径测试用例（21 条）",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-17",
+            "days_overdue": 11,
+            "status": "open"
+          },
+          {
+            "content": "更新 PRD v1.4：删免密、含运费口径、协议提示位置",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-13",
+            "days_overdue": 15,
+            "status": "open"
+          },
+          {
+            "content": "窗口期值班表（11/20 - 11/23）",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-18",
+            "days_overdue": 10,
+            "status": "open"
+          },
+          {
+            "content": "压测报告\"假设与限制\"一节复核签字",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-20",
+            "days_overdue": 8,
+            "status": "open"
+          },
+          {
+            "content": "灰度期值班升级",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-26 18:00",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "发布计划调整",
+            "owner": "**（产品负责人）",
+            "deadline": "2026-11-26",
+            "days_overdue": 2,
+            "status": "open"
+          },
+          {
+            "content": "本次故障整理为案例",
+            "owner": "**（项目经理）",
+            "deadline": "2026-11-27",
+            "days_overdue": 1,
+            "status": "open"
+          }
+        ],
+        "pending_review": [
+          {
+            "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+            "owner": "**（数据分析）",
+            "deadline": "2026-11-11 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）"
+          },
+          {
+            "content": "补埋 12 个埋点并自测",
+            "owner": "**（前端负责人）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "补埋 12 个埋点并自测"
+          },
+          {
+            "content": "埋点验收，确认 5 个关键事件可在看板查到",
+            "owner": "**（测试负责人）",
+            "deadline": "2026-11-13 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "埋点验收，确认 5 个关键事件可在看板查到"
+          },
+          {
+            "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+            "owner": "**（后端A）",
+            "deadline": "2026-11-12 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "输出压测方案（含 mock 范围、沙箱范围、限流假设）"
+          },
+          {
+            "content": "配置 **-oneclick 开关与自动停量规则",
+            "owner": "**（SRE）",
+            "deadline": "2026-11-17 18:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "配置 **-oneclick 开关与自动停量规则"
+          },
+          {
+            "content": "PRD 删除免密段落，补充'到手价含运费'字段定义",
+            "owner": "**（产品经理）",
+            "deadline": "2026-11-09 20:00",
+            "blocked_reason": "restatement",
+            "attempted_evidence": "PRD 删除免密段落，补充'到手价含运费'字段定义"
+          }
+        ]
+      }
+    }
+  ]
+}

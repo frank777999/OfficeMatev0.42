@@ -1,0 +1,107 @@
+{
+  "reports": [
+    {
+      "id": "rpt_001",
+      "created_at": "2026-11-26T10:19:40.188Z",
+      "week": "2026-11-23~2026-11-29",
+      "content": "# 办公助手周报（2026-11-23 ~ 2026-11-29）\n\n## 数字事实\n- 本周新增：6项\n- 本周完成：0项\n- 本周未完成：6项\n- 完成率：0%\n\n## 亮点\n本周无完成事项。\n\n## 风险项\n1. **准备数据迁移脚本**（刘强）：已逾期11天，属于过期项。建议立即协调资源完成。\n2. **提交用例评审报告**（陈静）：截止时间早于会议日期，疑似录入异常，需人工确认。\n3. **归档压测结果文档**（陈静）：截止时间早于会议日期，疑似录入异常，需人工确认。\n\n## 下周关注\n- 陈静负责的多项任务存在截止日期异常或未明确，需确认优先级\n- 数据迁移脚本逾期严重，可能影响后续工作进度",
+      "stats": {
+        "created": 6,
+        "done": 0,
+        "blocked": 0,
+        "open": 6,
+        "completion_rate": 0
+      },
+      "raw_data": {
+        "week": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "created_this_week": [
+          {
+            "content": "准备数据迁移脚本",
+            "owner": "刘强",
+            "deadline": "2026-11-15"
+          },
+          {
+            "content": "补交安全评估报告",
+            "owner": "陈静",
+            "deadline": "尽快"
+          },
+          {
+            "content": "完成灰度方案文档",
+            "owner": "未指明",
+            "deadline": "2026-12-15"
+          },
+          {
+            "content": "补录上季度漏项",
+            "owner": "陈静",
+            "deadline": null
+          },
+          {
+            "content": "提交用例评审报告",
+            "owner": "陈静",
+            "deadline": "2026-11-05"
+          },
+          {
+            "content": "归档压测结果文档",
+            "owner": "陈静",
+            "deadline": "2026-11-08"
+          }
+        ],
+        "completed_this_week": [],
+        "blocked": [],
+        "still_open": [
+          {
+            "content": "准备数据迁移脚本",
+            "owner": "刘强",
+            "deadline": "2026-11-15",
+            "flags": [
+              "overdue"
+            ],
+            "days_overdue": 11
+          },
+          {
+            "content": "补交安全评估报告",
+            "owner": "陈静",
+            "deadline": "尽快",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "完成灰度方案文档",
+            "owner": "未指明",
+            "deadline": "2026-12-15",
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "补录上季度漏项",
+            "owner": "陈静",
+            "deadline": null,
+            "flags": [],
+            "days_overdue": null
+          },
+          {
+            "content": "提交用例评审报告",
+            "owner": "陈静",
+            "deadline": "2026-11-05",
+            "flags": [
+              "inverted"
+            ],
+            "days_overdue": null
+          },
+          {
+            "content": "归档压测结果文档",
+            "owner": "陈静",
+            "deadline": "2026-11-08",
+            "flags": [
+              "inverted"
+            ],
+            "days_overdue": null
+          }
+        ]
+      }
+    }
+  ]
+}

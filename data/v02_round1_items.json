@@ -1,0 +1,781 @@
+{
+  "ok": true,
+  "items": [
+    {
+      "id": "ai_001",
+      "content": "修改连接池上限 200 → 500，清理慢查询日志",
+      "owner": "**（SRE）",
+      "deadline": "2026-11-10 23:30",
+      "quote": "[A-01] 修改连接池上限 200 → 500，清理慢查询日志\n         负责人：**（SRE）        截止：11/10 23:30\n         验收：压测前连续 24 小时无连接池告警\n         状态：进行中",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.041Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 17,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.041Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_002",
+      "content": "活动页改静态 H5，释放前端 2 人天",
+      "owner": "**（前端负责人）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-02] 活动页改静态 H5，释放前端 2 人天\n         负责人：**（前端负责人）  截止：11/13 18:00\n         验收：活动页可独立发布，不依赖改版分支\n         状态：进行中",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.042Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.042Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_003",
+      "content": "输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）",
+      "owner": "**（数据分析）",
+      "deadline": "2026-11-11 18:00",
+      "quote": "[A-03] 输出下单漏斗 5 个埋点字段清单（事件名 / 参数 / 触发时机）\n         负责人：**（数据分析）    截止：11/11 18:00\n         验收：前端可直接照单开发，无需二次确认\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.042Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 16,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.042Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_004",
+      "content": "补埋 12 个埋点并自测",
+      "owner": "**（前端负责人）",
+      "deadline": "2026-11-12 18:00",
+      "quote": "[A-04] 补埋 12 个埋点并自测\n         负责人：**（前端负责人）  截止：11/12 18:00\n         验收：** 环境可触发全部事件，参数非空\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.043Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 15,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.043Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_005",
+      "content": "埋点验收，确认 5 个关键事件可在看板查到",
+      "owner": "**（测试负责人）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-05] 埋点验收，确认 5 个关键事件可在看板查到\n         负责人：**（测试负责人）  截止：11/13 18:00\n         验收：看板截图附在周报，事件量级与预估偏差 < 20%\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.043Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.043Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_006",
+      "content": "输出压测方案（含 mock 范围、沙箱范围、限流假设）",
+      "owner": "**（后端A）",
+      "deadline": "2026-11-12 18:00",
+      "quote": "[A-06] 输出压测方案（含 mock 范围、沙箱范围、限流假设）\n         负责人：**（后端A）      截止：11/12 18:00\n         验收：**（SRE）签字，方案含回滚步骤\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.043Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 15,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.043Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_007",
+      "content": "11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线",
+      "owner": "**（后端A）",
+      "deadline": "2026-11-18 22:00",
+      "quote": "[A-07] 11/18 21:00 沙箱限流验证 30 分钟，输出 RT / 错误率曲线\n         负责人：**（后端A）      截止：11/18 22:00\n         验收：给出 200 / 500 QPS 两档的实际 RT 与错误率\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.044Z",
+      "status": "blocked",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 9,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.044Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        },
+        {
+          "at": "2026-11-27T12:51:40.925Z",
+          "from": "open",
+          "to": "blocked",
+          "evidence": "11/18 沙箱限流验证被联调挤占 [R-07] 责任人：**（后端A） 触发条件：11/16 联调未完成",
+          "source_meeting_id": "mtg_002"
+        }
+      ]
+    },
+    {
+      "id": "ai_008",
+      "content": "配置 **-oneclick 开关与自动停量规则",
+      "owner": "**（SRE）",
+      "deadline": "2026-11-17 18:00",
+      "quote": "[A-08] 配置 **-oneclick 开关与自动停量规则\n         负责人：**（SRE）        截止：11/17 18:00\n         验收：开关关闭后 60 秒内新流量归零；演练一次并录屏\n         状态：未开始",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.044Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 10,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.044Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_009",
+      "content": "PRD 删除免密段落，补充\"到手价含运费\"字段定义",
+      "owner": "**（产品经理）",
+      "deadline": "2026-11-09 20:00",
+      "quote": "[A-09] PRD 删除免密段落，补充\"到手价含运费\"字段定义\n         负责人：**（产品经理）    截止：11/09 20:00\n         验收：PRD v1.2 发评审群，变更点用批注标出\n         状态：进行中",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.044Z",
+      "status": "done",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 18,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.044Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        },
+        {
+          "at": "2026-11-27T12:51:40.925Z",
+          "from": "open",
+          "to": "done",
+          "evidence": "更新 PRD v1.4：删免密、含运费口径、协议提示位置 [A-20] 负责人：**（产品经理） 状态：进行中",
+          "source_meeting_id": "mtg_002"
+        }
+      ]
+    },
+    {
+      "id": "ai_010",
+      "content": "协调个人中心借调 1 人天",
+      "owner": "**（产品负责人）",
+      "deadline": "2026-11-10 12:00",
+      "quote": "[A-10] 协调个人中心借调 1 人天\n         负责人：**（产品负责人）  截止：11/10 12:00\n         验收：资源表更新，前端排期可见\n         状态：进行中",
+      "source_meeting_id": "mtg_001",
+      "created_at": "2026-11-27T12:51:11.045Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 17,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:11.045Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_011",
+      "content": "更新技术方案 v1.0：补 traceId、降级路径、幂等验收项",
+      "owner": "**（后端A）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-11] 更新技术方案 v1.0：补 traceId、降级路径、幂等验收项\n         负责人：**（后端A）      截止：11/13 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.926Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.926Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_012",
+      "content": "确认 requestId 在超时重试、网络错误重试下的复用实现",
+      "owner": "**（前端负责人）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-12] 确认 requestId 在超时重试、网络错误重试下的复用实现\n         负责人：**（前端负责人）  截止：11/13 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.926Z",
+      "status": "blocked",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.926Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        },
+        {
+          "at": "2026-11-27T12:52:19.022Z",
+          "from": "open",
+          "to": "blocked",
+          "evidence": "11/12 评审会 D-09 已明确\"超时重试必须复用 requestId\"，并作为 A-12 的验收项。A-12 在 11/13 交付时，结论是\"仅网络错误分支复用，超时分支待确认\"；该结论没有回流到评审会，也没有进风险登记（R-06 写了触发条件，但无人跟踪）。",
+          "source_meeting_id": "mtg_003"
+        }
+      ]
+    },
+    {
+      "id": "ai_013",
+      "content": "提供 batchDeduct 接口文档与联调环境",
+      "owner": "**（后端B）",
+      "deadline": "2026-11-14 18:00",
+      "quote": "[A-13] 提供 batchDeduct 接口文档与联调环境\n         负责人：**（后端B）      截止：11/14 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.927Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 13,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.927Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_014",
+      "content": "提供运费试算接口文档与联调环境",
+      "owner": "**（后端B）",
+      "deadline": "2026-11-14 18:00",
+      "quote": "[A-14] 提供运费试算接口文档与联调环境\n         负责人：**（后端B）      截止：11/14 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.928Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 13,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.928Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_015",
+      "content": "合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）",
+      "owner": "**（合规）",
+      "deadline": "2026-11-14 18:00",
+      "quote": "[A-15] 合规文案定稿（协议提示、地址使用目的说明、隐私政策更新）\n         负责人：**（合规）        截止：11/14 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.928Z",
+      "status": "done",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 13,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.928Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        },
+        {
+          "at": "2026-11-27T12:52:19.023Z",
+          "from": "open",
+          "to": "done",
+          "evidence": "合规文案 A-15 已于 11/14 定稿并上线，但\"默认勾选协议\"收到 3 起投诉，12 月改为显式确认（关联 11/12 评审会 **（合规）保留意见）。",
+          "source_meeting_id": "mtg_003"
+        }
+      ]
+    },
+    {
+      "id": "ai_016",
+      "content": "输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）",
+      "owner": "**（数据分析）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-16] 输出埋点数据字典（7 个事件，命名 **.order.oneclick.*）\n         负责人：**（数据分析）    截止：11/13 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.929Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.929Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_017",
+      "content": "完成 AB 实验方案（10% 对照组、观察指标、最小样本量）",
+      "owner": "**（数据分析）",
+      "deadline": "2026-11-16 18:00",
+      "quote": "[A-17] 完成 AB 实验方案（10% 对照组、观察指标、最小样本量）\n         负责人：**（数据分析）    截止：11/16 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.929Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 11,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.929Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_018",
+      "content": "提供沙箱支付账号 20 个 + 限流规则说明",
+      "owner": "**（后端A）",
+      "deadline": "2026-11-13 18:00",
+      "quote": "[A-18] 提供沙箱支付账号 20 个 + 限流规则说明\n         负责人：**（后端A）      截止：11/13 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.930Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.930Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_019",
+      "content": "编写降级路径测试用例（21 条）",
+      "owner": "**（测试负责人）",
+      "deadline": "2026-11-17 18:00",
+      "quote": "[A-19] 编写降级路径测试用例（21 条）\n         负责人：**（测试负责人）  截止：11/17 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.930Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 10,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.930Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_020",
+      "content": "更新 PRD v1.4：删免密、含运费口径、协议提示位置",
+      "owner": "**（产品经理）",
+      "deadline": "2026-11-13 12:00",
+      "quote": "[A-20] 更新 PRD v1.4：删免密、含运费口径、协议提示位置\n         负责人：**（产品经理）    截止：11/13 12:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.931Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 14,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.931Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_021",
+      "content": "窗口期值班表（11/20 - 11/23）",
+      "owner": "**（项目经理）",
+      "deadline": "2026-11-18 18:00",
+      "quote": "[A-21] 窗口期值班表（11/20 - 11/23）\n         负责人：**（项目经理）    截止：11/18 18:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.932Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 9,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.932Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_022",
+      "content": "压测报告\"假设与限制\"一节复核签字",
+      "owner": "**（SRE）",
+      "deadline": "2026-11-20 12:00",
+      "quote": "[A-22] 压测报告\"假设与限制\"一节复核签字\n         负责人：**（SRE）        截止：11/20 12:00",
+      "source_meeting_id": "mtg_002",
+      "created_at": "2026-11-27T12:51:40.933Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 7,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:51:40.933Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_023",
+      "content": "幂等键改为服务端生成",
+      "owner": "**（后端A）",
+      "deadline": "2026-12-01",
+      "quote": "[A-23] 幂等键改为服务端生成：hash(user_id + sku_id + address_id + 5 分钟时间窗)，客户端重试拿到同一 key，从设计上消除 \"换键\"可能；保留 (user_id, idem_key) 唯一索引兜底 负责人：**（后端A）      截止：12/01",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.024Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.024Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_024",
+      "content": "支付预校验增加熔断",
+      "owner": "**（后端A）+ **（SRE）",
+      "deadline": "2026-11-28",
+      "quote": "[A-24] 支付预校验增加熔断（错误率 ≥ 50% / 10s 触发），超时阈值 300ms → 800ms；熔断后降级为\"先建单后支付\"，不再走预授权 负责人：**（后端A）+ **（SRE）  截止：11/28",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.025Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.025Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_025",
+      "content": "压测接入支付沙箱，限流场景覆盖",
+      "owner": "**（测试负责人）+ **（SRE）",
+      "deadline": "2026-12-05",
+      "quote": "[A-25] 压测接入支付沙箱，限流场景覆盖 200 / 500 / 1,000 QPS 三档，禁止使用 mock；确需 mock 须技术负责人书面批准并登记假设 负责人：**（测试负责人）+ **（SRE）  截止：12/05",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.026Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.026Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_026",
+      "content": "新增账务一致性看板",
+      "owner": "**（数据分析）+ **（SRE）",
+      "deadline": "2026-11-30",
+      "quote": "[A-26] 新增账务一致性看板：支付成功 - 订单创建 = 差异单量，5 分钟粒度，差异 > 10 单即电话告警 负责人：**（数据分析）+ **（SRE）  截止：11/30",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.027Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.027Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_027",
+      "content": "频控：同一用户 3 秒内相同 SKU 重复提交直接拦截",
+      "owner": "**（后端A）",
+      "deadline": "2026-11-28",
+      "quote": "[A-27] 频控：同一用户 3 秒内相同 SKU 重复提交直接拦截，返回首次结果，不新建单 负责人：**（后端A）      截止：11/28",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.027Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.027Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_028",
+      "content": "灰度期值班升级",
+      "owner": "**（项目经理）",
+      "deadline": "2026-11-26 18:00",
+      "quote": "[A-28] 灰度期值班升级：双人 on-call、每 30 分钟群内播报指标、手动停量权限下放到值班 SRE（无需双签） 负责人：**（项目经理）    截止：11/26 18:00（当班即生效）",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.028Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 1,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.028Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_029",
+      "content": "补单 / 退款自动化",
+      "owner": "**（后端B）+ **（客服主管）",
+      "deadline": "2026-12-10",
+      "quote": "[A-29] 补单 / 退款自动化：从\"人工导表 + 脚本\"改为后台一键任务，支持按时间窗、错误码、SKU 维度筛选 负责人：**（后端B）+ **（客服主管）  截止：12/10",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.029Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.029Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_030",
+      "content": "库存预占增加超时释放校验与 T+1 超卖对账",
+      "owner": "**（后端B）",
+      "deadline": "2026-12-08",
+      "quote": "[A-30] 库存预占增加超时释放校验与 T+1 超卖对账，超卖自动生成赔付工单 负责人：**（后端B）      截止：12/08",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.030Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.030Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_031",
+      "content": "发布计划调整",
+      "owner": "**（产品负责人）",
+      "deadline": "2026-11-26",
+      "quote": "[A-31] 发布计划调整：12/08 仅放 20% → 50%，观察 72 小时；全量 12/15 评审，不自动放量 负责人：**（产品负责人）  截止：11/26",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.031Z",
+      "status": "open",
+      "flags": [
+        "overdue"
+      ],
+      "days_overdue": 1,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.031Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_032",
+      "content": "本次故障整理为案例，进入新人培训与发布 checklist",
+      "owner": "**（项目经理）",
+      "deadline": "2026-11-27",
+      "quote": "[A-32] 本次故障整理为案例，进入新人培训与发布 checklist （新增\"第三方限流假设是否已监控\"必答项） 负责人：**（项目经理）    截止：11/27",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.032Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.032Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_033",
+      "content": "统一对客话术",
+      "owner": "**（客服主管）",
+      "deadline": "2026-11-28",
+      "quote": "[A-33] 统一对客话术：覆盖\"已扣款未出单\"\"重复扣款\"\"超卖无货\"三类场景，客服与运营共用一版 负责人：**（客服主管）    截止：11/28",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.032Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.032Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_034",
+      "content": "监控补齐",
+      "owner": "**（SRE）",
+      "deadline": "2026-11-30",
+      "quote": "[A-34] 监控补齐：pre-create 分下游 RT、支付渠道限流余量（剩余配额百分比）、降级触发率三项 负责人：**（SRE）        截止：11/30",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.033Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.033Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    },
+    {
+      "id": "ai_035",
+      "content": "灰度期 AB 实验与故障叠加时的暂停规则",
+      "owner": "**（数据分析）",
+      "deadline": "2026-12-01",
+      "quote": "[A-35] 灰度期 AB 实验与故障叠加时的暂停规则：故障等级 ≥ P2 时自动暂停所有 AB 分流，避免指标污染 负责人：**（数据分析）    截止：12/01",
+      "source_meeting_id": "mtg_003",
+      "created_at": "2026-11-27T12:52:19.034Z",
+      "status": "open",
+      "flags": [],
+      "days_overdue": null,
+      "status_history": [
+        {
+          "at": "2026-11-27T12:52:19.034Z",
+          "from": null,
+          "to": "open",
+          "evidence": "创建"
+        }
+      ]
+    }
+  ]
+}
